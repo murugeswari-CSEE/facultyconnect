@@ -8,6 +8,17 @@ Real-time faculty availability system for colleges. Students check whether a pro
 - **Student dashboard (React):** colour-coded live status, updates instantly with no refresh
 - **Admin portal:** manage professors, departments and timetables, with activity logs
 - **Real-time updates** with Socket.IO
+- <img width="1080" height="2400" alt="1000191195" src="https://github.com/user-attachments/assets/5069b78d-6b0f-4825-95eb-2c51a4a98cb6" />
+<img width="1080" height="2400" alt="1000191196" src="https://github.com/user-attachments/assets/d620b448-ba9e-4632-8138-83b681dbc16c" />
+
+  <img width="1080" height="2400" alt="1000191190" src="https://github.com/user-attachments/assets/353c249a-335d-4363-b200-6e1f055d149c" />
+<img width="1079" height="2289" alt="1000191189" src="https://github.com/user-attachments/assets/dc1af9d8-e352-4b9d-ab01-b2905156caa4" />
+
+  <img width="1080" height="2400" alt="1000191193" src="https://github.com/user-attachments/assets/ca61c504-b673-4199-b598-1b55f41207e6" />
+<img width="1080" height="2400" alt="1000191192" src="https://github.com/user-attachments/assets/2481b131-410c-4373-b179-6181c9eafe39" />
+<img width="1080" height="2400" alt="1000191186" src="https://github.com/user-attachments/assets/4653b986-112b-4f60-89ce-4ef0267465b0" />
+<img width="304" height="321" alt="1000191185" src="https://github.com/user-attachments/assets/8219fa05-15d1-499e-8975-d3a29a1b4973" />
+
 
 ## Tech Stack
 | Part | Tech |
