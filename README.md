@@ -1,12 +1,8 @@
 ## FacultyConnect
 
-Real-time faculty availability system for colleges. Students check whether a professor is in class, in cabin, in a meeting or out of office, without walking to the cabin.
+Real-time faculty availability system for colleges. Students can check whether a professor is in class, in cabin, in a meeting or out of office without walking to the cabin.
 
-**Live demo:** https://facultyconnect-dashboard.onrender.com
-
-**Backend API:** https://facultyconnect-241s.onrender.com
-
-*Hosted on Render's free tier, so the first load may take about 50 seconds.*
+Professors update their status from an Android app. The system also sets "In Class" automatically by matching the current time against each professor's timetable. Changes appear on the student dashboard instantly, with no page refresh, using Socket.IO.
 
 ## Features
 - **Android app (professors):** login, one-tap status (In Cabin / In Meeting / Out of Office), quick-location buttons, "Resume Automatic" button
@@ -21,7 +17,7 @@ Real-time faculty availability system for colleges. Students check whether a pro
 |:---:|:---:|:---:|:---:|
 | <img src="https://github.com/user-attachments/assets/8219fa05-15d1-499e-8975-d3a29a1b4973" width="180"> | <img src="https://github.com/user-attachments/assets/4653b986-112b-4f60-89ce-4ef0267465b0" width="180"> | <img src="https://github.com/user-attachments/assets/2481b131-410c-4373-b179-6181c9eafe39" width="180"> | <img src="https://github.com/user-attachments/assets/ca61c504-b673-4199-b598-1b55f41207e6" width="180"> |
 | Screen 1 | Screen 2 | Screen 3 | Screen 4 |
-| <img src="https://github.com/user-attachments/assets/353c249a-335d-4363-b200-6e1f055d149c" width="180"> | <img src="https://github.com/user-attachments/assets/d620b448-ba9e-4632-8138-83b681dbc16c" width="180"> | <img src="https://github.com/user-attachments/assets/5069b78d-6b0f-4825-95eb-2c51a4a98cb6" width="180"> | |
+| <img src="https://github.com/user-attachments/assets/36aa7044-b87d-4e5e-820e-b085746037dc" width="180"> | <img src="https://github.com/user-attachments/assets/c3c77bfa-eeae-49b0-ad3a-98a5b9e66c7e" width="180"> | <img src="https://github.com/user-attachments/assets/5069b78d-6b0f-4825-95eb-2c51a4a98cb6" width="180"> | |
 | Screen 5 | Screen 6 | Screen 7 | |
 
 ## Tech Stack
