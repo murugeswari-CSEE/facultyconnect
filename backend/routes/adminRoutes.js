@@ -5,11 +5,6 @@ const router = express.Router();
 
 router.post('/login', (req, res) => {
   const { email, password } = req.body;
-  console.log("Entered email:", email);
-console.log("ENV email:", process.env.ADMIN_EMAIL);
-
-console.log("Entered password:", password);
-console.log("ENV password:", process.env.ADMIN_PASSWORD);
 
   if (
     email !== process.env.ADMIN_EMAIL ||

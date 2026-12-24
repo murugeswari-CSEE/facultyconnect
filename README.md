@@ -15,20 +15,46 @@ Real-time faculty availability system for colleges. Students check whether a pro
 | Mobile | Android Studio, Java, Retrofit |
 | Web | React (Vite), Axios, Socket.IO client |
 | Backend | Node.js, Express, Socket.IO, JWT |
-| Database | MongoDB Atlas, Redis |
+| Database | MongoDB Atlas |
 | Tools | Postman, Render, Git |
 
 ## Architecture
-Android app -> Node/Express API -> MongoDB + Redis -> Socket.IO -> Student dashboard
+Android app -> Node/Express API -> MongoDB -> Socket.IO -> Student dashboard
 
+A background watcher in the backend recomputes every professor's status every 30 seconds from the timetable and pushes changes to connected dashboards over Socket.IO.
+
+## Folder structure
+| Folder | What it is |
+|---|---|
+| `backend/` | Node.js + Express API, Socket.IO server, status watcher |
+| `web-dashboard/` | React (Vite) student dashboard |
+| `admin-portal/` | React (Vite) admin portal |
+| `android-app/` | Android app for professors |
 
 ## Setup
-cd backend && npm install
-# create .env with MONGO_URI, REDIS_URL, JWT_SECRET, ADMIN credentials
+**Backend**
+```bash
+cd backend
+npm install
+# create a .env file with: MONGO_URI, JWT_SECRET, ADMIN_EMAIL, ADMIN_PASSWORD
 npm start
 ```
-Web: `cd web && npm install && npm run dev`
-Android: open `/android` in Android Studio, set the API base URL, run.
+
+**Student dashboard**
+```bash
+cd web-dashboard
+npm install
+npm run dev
+```
+
+**Admin portal**
+```bash
+cd admin-portal
+npm install
+npm run dev
+```
+
+**Android:** open `android-app/` in Android Studio, set the API base URL, and run.
 
 ## API (sample)
 | Method | Endpoint | Purpose |
@@ -43,4 +69,10 @@ Android: open `/android` in Android Studio, set the API base URL, run.
 
 ## Status
 Presented to external examiners and tested on their phones.
+
+## Known limitations / planned work
+- Admin routes still need JWT verification middleware (login issues a token, but routes do not yet check it).
+- Add Redis caching for computed professor statuses.
+- Add automated API tests.
+- Add screenshots and a live demo link.
 
