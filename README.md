@@ -2,7 +2,11 @@
 
 Real-time faculty availability system for colleges. Students check whether a professor is in class, in cabin, in a meeting or out of office, without walking to the cabin.
 
-**Live demo (backend):** https://facultyconnect-241s.onrender.com
+**Live demo:** https://facultyconnect-dashboard.onrender.com
+
+**Backend API:** https://facultyconnect-241s.onrender.com
+
+*Hosted on Render's free tier, so the first load may take about 50 seconds.*
 
 ## Features
 - **Android app (professors):** login, one-tap status (In Cabin / In Meeting / Out of Office), quick-location buttons, "Resume Automatic" button
