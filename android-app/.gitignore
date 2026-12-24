@@ -13,3 +13,8 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# JVM crash dumps and IDE settings
+hs_err_pid*.log
+replay_pid*.log
+/.idea/
